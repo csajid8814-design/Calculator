@@ -1,0 +1,135 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root,
+[data-theme="titanium"] {
+  --bg-canvas: #13161b;
+  --bg-header: #111419;
+  --bg-panel: #1a1e26;
+  --bg-panel-alt: #161920;
+  --bg-display: #0e1116;
+  --bg-control: #202530;
+  --bg-control-hover: #29303e;
+  --bg-key-num: #252b37;
+  --bg-key-num-hover: #2f3746;
+  --bg-key-op: #1e2533;
+  --bg-key-op-hover: #283245;
+  --bg-key-fn: #171b24;
+  --bg-key-fn-hover: #212734;
+  --bg-hover-row: #202531;
+  --border-subtle: #242a36;
+  --border-strong: #2e3646;
+  --grid-line: #1a212e;
+  --grid-axis: #3b475e;
+}
+
+[data-theme="abyssal"] {
+  --bg-canvas: #061014;
+  --bg-header: #060e12;
+  --bg-panel: #0b181e;
+  --bg-panel-alt: #091419;
+  --bg-display: #050c10;
+  --bg-control: #102129;
+  --bg-control-hover: #162d38;
+  --bg-key-num: #13252e;
+  --bg-key-num-hover: #1a333f;
+  --bg-key-op: #0f212b;
+  --bg-key-op-hover: #162e3c;
+  --bg-key-fn: #0c1a21;
+  --bg-key-fn-hover: #132630;
+  --bg-hover-row: #0f1f27;
+  --border-subtle: #142730;
+  --border-strong: #1c3542;
+  --grid-line: #10222b;
+  --grid-axis: #294c5c;
+}
+
+[data-theme="midnight"] {
+  --bg-canvas: #080b18;
+  --bg-header: #070a15;
+  --bg-panel: #0f1429;
+  --bg-panel-alt: #0c1022;
+  --bg-display: #060914;
+  --bg-control: #151c38;
+  --bg-control-hover: #1d274d;
+  --bg-key-num: #182040;
+  --bg-key-num-hover: #212c56;
+  --bg-key-op: #141c3a;
+  --bg-key-op-hover: #1c274f;
+  --bg-key-fn: #10162d;
+  --bg-key-fn-hover: #172040;
+  --bg-hover-row: #141a34;
+  --border-subtle: #1a2240;
+  --border-strong: #253057;
+  --grid-line: #141b36;
+  --grid-axis: #334273;
+}
+
+[data-theme="carbon"] {
+  --bg-canvas: #0c0c0e;
+  --bg-header: #0a0a0c;
+  --bg-panel: #141417;
+  --bg-panel-alt: #111114;
+  --bg-display: #09090b;
+  --bg-control: #1c1c21;
+  --bg-control-hover: #25252b;
+  --bg-key-num: #1f1f25;
+  --bg-key-num-hover: #292930;
+  --bg-key-op: #1a1b22;
+  --bg-key-op-hover: #23252e;
+  --bg-key-fn: #151519;
+  --bg-key-fn-hover: #1e1e24;
+  --bg-hover-row: #19191e;
+  --border-subtle: #202026;
+  --border-strong: #2a2a32;
+  --grid-line: #1a1a20;
+  --grid-axis: #3c3c47;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: #f1f5f9;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+/* Custom subtle dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--grid-axis);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

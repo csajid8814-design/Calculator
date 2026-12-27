@@ -1,0 +1,12 @@
+{
+  "appId": "com.calibron.scientific",
+  "appName": "Calibron",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#13161b"
+  },
+  "ios": {
+    "backgroundColor": "#13161b"
+  }
+}

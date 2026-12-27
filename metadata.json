@@ -1,0 +1,6 @@
+{
+  "name": "Calibron Scientific",
+  "description": "A precision dark-mode scientific calculator with algebraic expression parsing, live function plotting, physical constants library, and calculation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
